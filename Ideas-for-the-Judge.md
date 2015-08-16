@@ -19,3 +19,5 @@ Here we will list all our crazy ideas that can be in our POJ.
     * You can generate a report with the subscribed users, counting only a set of problems, in a given interval of time.
 * A tutorial section? like topcoder tutorials?
 * view  code and cases of input and output, showing where this  wrong , type codefores status......
+* challenges, type topcoder and codeforces where the contestant see the code
+and put cases input for kill your code, and so win points....., good single on contests..  :)
